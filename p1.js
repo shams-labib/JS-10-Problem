@@ -2,5 +2,5 @@ function reverseString(str) {
   return str.split("").reverse().join("");
 }
 
-const mal = reverseString("1,2,3");
-console.log(mal);
+const h1 = reverseString("5, ,3,3,4");
+console.log(h1);

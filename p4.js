@@ -9,5 +9,5 @@ function findMax(arr) {
   return max;
 }
 
-const hello = findMax([88, 95, 5, 63, 5, 55, 9, 25]);
+const hello = findMax([88, 95, 110, 5, 63, 5, 55, 9, 25]);
 console.log(hello);

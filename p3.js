@@ -3,5 +3,5 @@ function isPalindrome(str) {
   return str === reversed;
 }
 
-const r = isPalindrome("7,a, ,9,4,5,6");
+const r = isPalindrome("7,7");
 console.log(r);

@@ -7,5 +7,5 @@ function sumArray(arr) {
   return sum;
 }
 
-const helogelo = sumArray([5, 78, 421, 52, 6]);
+const helogelo = sumArray([10, 10, 10]);
 console.log(helogelo);
